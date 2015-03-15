@@ -17,19 +17,19 @@ Read more about TRIMP <a href='http://www.pponline.co.uk/encyc/training-schedule
 ### How do I use it? ###
 To change the settings go to the settings view and select the TRIMP plugin. Below is an example where I have changed the number of zones to 9, the start zone to 37% and set the factors to 1,2,...,9. Also, in the figure I have annotated which parts are editable.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/Settings.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/Settings.png)
+![images/plugins/trimp/Settings.png](images/plugins/trimp/Settings.png)
 
 You can use the plugin to calculate either in the activity detail view or in the activity report view. Below is shown how the plugin looks:
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/ActivityDetailView.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/ActivityDetailView.png)
+![images/plugins/trimp/ActivityDetailView.png](images/plugins/trimp/ActivityDetailView.png)
 
 For using the plugin on multiple activities go to the activity report view and select a collection of activities by either holding down control and select some activities individually, or holding down shift and select a list of activities by first select the start activity and second select the end activity. Here is a situation where I've selected some activities by holding down control and selected some activities:
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/ActivityReportView.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/ActivityReportView.png)
+![images/plugins/trimp/ActivityReportView.png](images/plugins/trimp/ActivityReportView.png)
 
 In the case where you have calculated the TRIMP value for a collection of activities it may be nice to see the individual TRIMP value per activity. You do this by selecting the <i>Graph</i> pane in the TRIMP result window as shown below.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/Graph.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/trimp/Graph.png)
+![images/plugins/trimp/Graph.png](images/plugins/trimp/Graph.png)
 
 ### Feedback ###
 For patches, bugreports or feature suggestions, use the Google Code issue list.

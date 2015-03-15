@@ -9,7 +9,7 @@ Using the list you can compare values like, heart rate, distance, pace etc betwe
 
 You can compare the routes taken using the Route window where the routes for all of the compared activities are drawn on the map.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayOverview.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayOverview.png)
+![images/plugins/overlay/OverlayOverview.png](images/plugins/overlay/OverlayOverview.png)
 
 ## Use case: Comparing races ##
 Overlay makes it easy to compare your performance in different races over the year, or maybe the performance in the same race over the years. When you've chosen the relevant activities, you can set one of them as the reference that other activities will be compared to. By default, the first activity in the list will be the reference.
@@ -30,11 +30,11 @@ Overlay can be used from the daily activity view or the activity report view. Th
 
 First go to the activity reports and select the activities that you wish to compare. You do this either by pressing down control and then select some activities, or by holding down shift and then select a range of activities by clicking the start and end element. In the activity report view, you can also select a line that has sub-items a line that has sub-items (like the month of December 2010 if the activity report list is grouped by year, month). Once you have selected at least one activity you are able to apply the Overlay plugin as shown in the figure below.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/StartOverlay.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/StartOverlay.png)
+![images/plugins/overlay/StartOverlay.png](images/plugins/overlay/StartOverlay.png)
 
 Above: Open Overlay as an Activity Page inside SportTracks.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/StartOverlayPopup.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/StartOverlayPopup.png)
+![images/plugins/overlay/StartOverlayPopup.png](images/plugins/overlay/StartOverlayPopup.png)
 
 Above: Open Overlay in a popup window containing the list and the chart, allowing a larger chart to be used.
 
@@ -42,7 +42,7 @@ Above: Open Overlay in a popup window containing the list and the chart, allowin
 ### Selecting list contents ###
 You can customize the list to your own liking by selecting what columns you need and in which order you want them.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayColumnChoice.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayColumnChoice.png)
+![images/plugins/overlay/OverlayColumnChoice.png](images/plugins/overlay/OverlayColumnChoice.png)
 
 Above: Choose the contents of the list.
 
@@ -54,7 +54,7 @@ The chart x-axis can be either time or distance. Your choose with the radio butt
 
 What data series that should be shown is selected using the context menu, which is opened by clicking the arrow to the right of the text "Overlay chart".
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayChartMenu.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/OverlayChartMenu.png)
+![images/plugins/overlay/OverlayChartMenu.png](images/plugins/overlay/OverlayChartMenu.png)
 
 Above: Opening the menu.
 
@@ -63,7 +63,7 @@ The most common data series can also be selected in the chart bar just above the
 ### Plotting comparisons to the reference activity ###
 In the Show diff menu, you can select data series that for each point in time (or distance) show the difference between each activity and the reference activity. You can select time, distance or heart rate.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/ShowDiffTime.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/ShowDiffTime.png)
+![images/plugins/overlay/ShowDiffTime.png](images/plugins/overlay/ShowDiffTime.png)
 
 Above: Choose the tracks to plot in the chart using the bar or the menu.
 
@@ -73,12 +73,12 @@ The reference activity can be chosen using the context menu of the list. First s
 ### Category average ###
 It is possible to see a category average for a collection of activities. Average is basically the average of each activity in some category, so, e.g., if you have three activities chosen and selected the heart rate track, then the category average is the average of each point of the three graphs. The category average is displayed as a black line.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/CategoryAverage.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/CategoryAverage.png)
+![images/plugins/overlay/CategoryAverage.png](images/plugins/overlay/CategoryAverage.png)
 
 ### Moving average ###
 The moving average filters each single graph. If the filter width it is set to 0 seconds or 0 meters it will show the average from the start of the activity; i.e., each point is the average of all the preceding points on the graph. This is similar to looking at your average speed or average heart rate on your watch. If you set the moving average to something bigger than 0, then the average is the average over the past seconds or meters. If the moving average is set to 120 seconds then the average of each point, will be the average of the last two minutes.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/MovingAverage.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/overlay/MovingAverage.png)
+![images/plugins/overlay/MovingAverage.png](images/plugins/overlay/MovingAverage.png)
 
 ### Offset ###
 If you want to compare two activities but the interesting parts are not located at exactly the same time or distance, it is possible to set an offset on one of the activities. Select the activity in the list or the chart, open the menu and select "Select activity offset". A popup dialog will open, allowing you to enter an offset. The offset will be in time or distance depending on your current x-axis selection.

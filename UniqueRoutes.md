@@ -2,7 +2,7 @@
 
 Note: This wiki is only partly updated to the features in this plugin.
 
-![http://gps-running.googlecode.com/svn/wiki/images/uniqueroutes.png](http://gps-running.googlecode.com/svn/wiki/images/uniqueroutes.png)
+![images/uniqueroutes.png](images/uniqueroutes.png)
 
 # What does it do? #
 When you run outside it really matters what route you take if want to make a personal record. This is why it does not always make sense to compare, e.g., two 5k run on two different routes if one route is very hilly and the other is not. And worse, it may not make sense to compare two activities that cover the same route but are in the opposite direction. For example a route such as A -> B -> C (the route from A to C via B) may be more difficult than a route that cover the same points but are in the opposite direction; C -> B -> A. For example, running a route with a long slow ascend that ends with a sharp descent are often (that is what I experience) different in difficulty than the route that start with a sharp ascend and ends with a long slow descend. Therefore, manually trying weeding out all the routes that are similar to some activity that you are considering in SportTracks is - and I think you agree - very tedious.
@@ -20,7 +20,7 @@ The suggested usage is from [UniqueRoutes Trail](http://code.google.com/p/trails
   * Select the UniqueRoutes Trail in the dropdown list.
 The Trails plugin has many more features than the simple viewer in UniqueRoutes and offers for instance graphs and display on the map.
 
-The plugin specific activity page is activated by selecting the [activity detail page](http://gps-running.googlecode.com/svn/wiki/images/plugins/uniqueroutes/ActivityDetailView.png), both in Daily Activity View and Activity Reports view.
+The plugin specific activity page is activated by selecting the [activity detail page](images/plugins/uniqueroutes/ActivityDetailView.png), both in Daily Activity View and Activity Reports view.
 
 ## Activities searched ##
 ### Single Activity ###
@@ -73,7 +73,7 @@ The settings for the plugin are shown below, and it is here you specify when the
 
 There are also some configurations from the list context menu.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/uniqueroutes/Settings.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/uniqueroutes/Settings.png)
+![images/plugins/uniqueroutes/Settings.png](images/plugins/uniqueroutes/Settings.png)
 
 # Internals #
 The plugin generally works fine detecting similar routes, but due to optimizations it can detect routes that are in the same area, but but can be considered to follow other areas. Using the Common Stretches approach will be very slow with many activities.

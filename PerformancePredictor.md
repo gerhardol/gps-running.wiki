@@ -15,14 +15,14 @@ The plugin presents all algorithms in the time prediction table and graph, so yo
 
 ## Dave Cameron ##
 The Dave Cameron model works as follows:
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/davecameron.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/davecameron.png)
+![images/plugins/performancepredictor/davecameron.png](images/plugins/performancepredictor/davecameron.png)
 
 Here d<sub>old</sub> and t<sub>old</sub> both refer to the race you use as input to the model; i.e., the distance and time of the race. By selecting d<sub>new</sub> at various distances we can calculate the predicted time at these distances t<sub>new</sub>.
 
 ## Pete Riegel ##
 The Pete Riegel model is similar to the Cameron model:
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/peteriegel.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/peteriegel.png)
+![images/plugins/performancepredictor/peteriegel.png](images/plugins/performancepredictor/peteriegel.png)
 
 The algorithm is designed for the "endurance range" about 5 to 120 minutes. By default the fatigue factor is set for running, but it can be used for some other sports too in the plugin settings: http://www.runscore.com/coursemeasurement/Articles/ARHE.pdf
 
@@ -84,7 +84,7 @@ Note though that the base activity and the distance to predict for should be sim
 If you click the prediction table (except when manually overriding), the activity and the corresponding used part of the activity is marked on the Route view. Double clicking the row will open the activity itself.
 
 # Activity Page #
-Go to the activity detail view and select the Performance Predictor plugin from the Analyze menu as shown [here](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/ActivityDetailView.png).
+Go to the activity detail view and select the Performance Predictor plugin from the Analyze menu as shown [here](images/plugins/performancepredictor/ActivityDetailView.png).
 
 The side bar can be hidden, use the title menu (the triangle).
 
@@ -92,37 +92,37 @@ Here is a couple of images of the plugin in action:
 
 ## Time Prediction ##
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-timeprediction.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-timeprediction.png)
+![images/plugins/performancepredictor/performancepredictor-timeprediction.png](images/plugins/performancepredictor/performancepredictor-timeprediction.png)
 
 ## Training suggestions ##
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-training.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-training.png)
+![images/plugins/performancepredictor/performancepredictor-training-training.png](images/plugins/performancepredictor/performancepredictor-training-training.png)
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-pace.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-pace.png)
+![images/plugins/performancepredictor/performancepredictor-training-pace.png](images/plugins/performancepredictor/performancepredictor-training-pace.png)
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-interval.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-training-interval.png)
+![images/plugins/performancepredictor/performancepredictor-training-interval.png](images/plugins/performancepredictor/performancepredictor-training-interval.png)
 
 ## Extrapolate ##
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-ideal.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-ideal.png)
+![images/plugins/performancepredictor/performancepredictor-extrapolate-ideal.png](images/plugins/performancepredictor/performancepredictor-extrapolate-ideal.png)
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-temperature.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-temperature.png)
+![images/plugins/performancepredictor/performancepredictor-extrapolate-temperature.png](images/plugins/performancepredictor/performancepredictor-extrapolate-temperature.png)
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-weight.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-weight.png)
+![images/plugins/performancepredictor/performancepredictor-extrapolate-weight.png](images/plugins/performancepredictor/performancepredictor-extrapolate-weight.png)
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-age.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/performancepredictor-extrapolate-age.png)
+![images/plugins/performancepredictor/performancepredictor-extrapolate-age.png](images/plugins/performancepredictor/performancepredictor-extrapolate-age.png)
 
 # Edit menu #
 
 Select one or more activities in Daily Activity or Report View, go to the Analyze menu and select the "Performance Predictor" item. The information is the same as the Predictor View when invoked as an Activity Page.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/EditFunction.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/EditFunction.png)
+![images/plugins/performancepredictor/EditFunction.png](images/plugins/performancepredictor/EditFunction.png)
 
 # Settings #
 
 It is possible to add and remove the distances that the plugin use in its calculation by going to the settings panel for the Performance Predictor plugin as shown in this figure:
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/Settings.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/performancepredictor/Settings.png)
+![images/plugins/performancepredictor/Settings.png](images/plugins/performancepredictor/Settings.png)
 
 # Other Plugins #
 ## Trails ##

@@ -8,11 +8,11 @@ SportTracks 3.0.4060 shows the summary for common fields but not yet for zones. 
 # How do I use it? #
 Go to the activity report view. Select a collection of activities by either holding down control and select some activities individually, or holding down shift and select a list of activities by first select the start activity and second select the end activity. The figure below shows a situation where a list of five activities have been chosen.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/accumulatedsummary/ActivityReportEdit.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/accumulatedsummary/ActivityReportEdit.png)
+![images/plugins/accumulatedsummary/ActivityReportEdit.png](images/plugins/accumulatedsummary/ActivityReportEdit.png)
 
 After selecting the activities use the accumulated summary plugin in the edit activity menu, and you get will see a window such as the one shown below.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/accumulatedsummary/AccumulatedSummary.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/accumulatedsummary/AccumulatedSummary.png)
+![images/plugins/accumulatedsummary/AccumulatedSummary.png](images/plugins/accumulatedsummary/AccumulatedSummary.png)
 
 # Feedback #
 For feedback please use the thread for this plugin at SportTracks forum [here](http://www.zonefivesoftware.com/SportTracks/Forums/viewforum.php?f=34).

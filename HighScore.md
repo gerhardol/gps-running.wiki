@@ -36,7 +36,7 @@ You don't need to specify each problem and then get the plugin to calculate it f
   * Select the activities you are interested in (Daily Activity or Reports).
   * Select activity page (or popup from Analyze menu).
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/highscore.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/highscore.png)
+![images/plugins/highscore/highscore.png](images/plugins/highscore/highscore.png)
 
 ## Suggested Use ##
 The suggested usage is from [HighScore Trail](http://code.google.com/p/trails/wiki/Features#HighScore_Trail). The quick guide:
@@ -50,17 +50,17 @@ The settings described in next section applies to the HighScore trail too.
 ## Details ##
 A good place to start when using this plugin is by looking at the settings. These can be found in the settings view under the <i>High Score</i> entry. Here you will see the five different categories of things (distance, time, elevation, heart rate, pace/speed zone) that the plugin uses to find the best solutions. By default the plugin comes with a wide range of settings which you may remove or add parts to if they do not suit you, and the plugin will use these updated values instead. Below is the settings panel.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/Settings.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/Settings.png)
+![images/plugins/highscore/Settings.png](images/plugins/highscore/Settings.png)
 
 It is possible to see high scores for a single activity in the activity detail view or for collection of activities in the activity report view. The picture below show how to use the High Score plugin in the activity detail view: press the menu that lets you select splits, pace, elevation and so on and select the entry High Score.
 
-![http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/ActivityDetailSummary.png](http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/ActivityDetailSummary.png)
+![images/plugins/highscore/ActivityDetailSummary.png](images/plugins/highscore/ActivityDetailSummary.png)
 
 When you have selected the High Score plugin in the activity
 detail view you will see something similar the picture below. At the top you can select if you want to see the maximum or minimum of either distance, time, or elevation over various values that is specified in the settings. In the picture below the setting is "Show maximal distance per specified speed zone. Show pace". This means that High Score plugin will find the longest distances where you where in a particular speed zone. The final part "Show pace" means that the speed is shown as time/length. If the settings was "Show speed" it would be shown as length/time. High Score Plugin show tooltips on each row in the table that tells which goal the result in the row corresponds to.
 If you click the table, the corresponding part of the GPS track is marked.
 
-To use the High Score plugin on multiple activities go to the activity report view and select some activities. Then open the activity page or select Analyze -> High Score for a popup. See following [link](http://gps-running.googlecode.com/svn/wiki/images/plugins/highscore/ActivityReport.png) for selecting the menu.
+To use the High Score plugin on multiple activities go to the activity report view and select some activities. Then open the activity page or select Analyze -> High Score for a popup. See following [link](images/plugins/highscore/ActivityReport.png) for selecting the menu.
 
 The popup dialog looks similar to the activity page.
 
