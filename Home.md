@@ -12,15 +12,15 @@ Also includes the following plugins, no longer in development:
 See the links above for more information about the plugins.
 Some screenshots:
 
-![images/plugins/uniqueroutes/uniqueroutes.png](images/plugins/uniqueroutes/uniqueroutes.png)
+![](images/plugins/uniqueroutes/uniqueroutes.png)
 
-![images/plugins/overlay/overlay.png](images/plugins/overlay/overlay.png)
+![](images/plugins/overlay/overlay.png)
 
-![images/plugins/performancepredictor/performancepredictor-timeprediction.png](images/plugins/performancepredictor/performancepredictor-timeprediction.png)
-![images/performancepredictor-training-training.png](images/performancepredictor-training-training.png)
+![](images/plugins/performancepredictor/performancepredictor-timeprediction.png)
+![](images/plugins/performancepredictor/performancepredictor-training-training.png)
 
-![images/plugins/highscore/highscore.png](images/plugins/highscore/highscore.png)
+![](images/plugins/highscore/highscore.png)
 
-![images/plugins/accumulatedsummary/accumulatedsummary.png](images/plugins/accumulatedsummary/accumulatedsummary.png)
+![](images/plugins/accumulatedsummary/accumulatedsummary.png)
 
-![images/plugins/trimp/trimp.png](images/plugins/trimp/trimp.png)
+![](images/plugins/trimp/trimp.png)
