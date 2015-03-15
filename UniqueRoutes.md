@@ -14,7 +14,7 @@ The way it goes about evaluating if two activities are similar it tests if the t
 # Search for Similar Routes #
 The plugin can be used in several ways, also from other plugins.
 
-The suggested usage is from [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#UniqueRoutes_Trail). The quick guide:
+The suggested usage is from [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#uniqueroutes-trail). The quick guide:
   * Select the activity.
   * Select Trails activity page
   * Select the UniqueRoutes Trail in the dropdown list.
@@ -43,14 +43,14 @@ In this case, the complete route snippet (with a percent outside) must be includ
 Several other plugins has implemented support for directly using the Unique Routes plugin. Other plugins use the same settings as in Unique Routes (Radius, Category filter etc).
 
   * Search for similar activities:  [Overlay](http://www.zonefivesoftware.com/sporttracks/plugins/?p=overlay), [Matrix](http://www.zonefivesoftware.com/sporttracks/plugins/?p=matrix), [Dot Racing](http://www.zonefivesoftware.com/sporttracks/plugins/?p=dot-racing)
-  * Search for similar trails (route snippets/parts of activities): [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) - allows viewing the results in Graphs too. See [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#UniqueRoutes_Trail) and [Add similar with UniqueRoutes](http://code.google.com/p/trails/wiki/Features#Add_similar_with_UniqueRoutes) for more features.
-  * Mark [Common Stretches](UniqueRoutes#Common_Stretches.md) to mark the parts matching the reference result. [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails)
-  * Use [Common Stretches](UniqueRoutes#Common_Stretches.md) to set offset. [Overlay](http://www.zonefivesoftware.com/sporttracks/plugins/?p=overlay)
+  * Search for similar trails (route snippets/parts of activities): [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) - allows viewing the results in Graphs too. See [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#uniqueroutes-trail) and [Add similar with UniqueRoutes](http://github.com/gerhardol/trails/wiki/Features#add-similar-with-uniqueroutes) for more features.
+  * Mark [Common Stretches](UniqueRoutes#common-stretches) to mark the parts matching the reference result. [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails)
+  * Use [Common Stretches](UniqueRoutes#common-stretches) to set offset. [Overlay](http://www.zonefivesoftware.com/sporttracks/plugins/?p=overlay)
 
 # Features in the activity page #
 ## Map related ##
   * Click activities (ctrl-click or shift-click for multiple activities) in the list, and they will show on the map.
-  * Click on an activity in the list to mark [Common Stretches](UniqueRoutes#Common_Stretches.md). If a single activity is shown (the standard SportTracks track in the Route panel) the corresponding parts in the reference activity is shown too.
+  * Click on an activity in the list to mark [Common Stretches](UniqueRoutes#common-stretches). If a single activity is shown (the standard SportTracks track in the Route panel) the corresponding parts in the reference activity is shown too.
 
 ## Send to other plugins ##
   * Search plugin: Select activity results, then right-click in list, Analyze -> Select marked results in activity list.

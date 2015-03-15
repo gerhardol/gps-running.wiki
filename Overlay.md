@@ -108,7 +108,7 @@ The Trails plugin has more or less all features in Overlay and a lot more. You m
 
 [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) compares activities, normally based on positions. While it can be used to compare GPS activities without positions, Overlay is simpler in this aspect. The plugins share many features and code, as the same developer is involved in both, but most development has been put into Trails. Trails plugin also allows you to compare sections and splits of activities.
 
-The [Split](http://github.com/gerhardol/trails/wiki/Features#Split_Analysis) trail is similar to the Overlay functionality.
+The [Split](http://github.com/gerhardol/trails/wiki/Features#split-analysis) trail is similar to the Overlay functionality.
 
 Quick guide:
   * Select the activities you are interested in (Daily Activity or Reports).
@@ -120,5 +120,5 @@ See also the [Tutorial](http://github.com/gerhardol/trails/wiki/Tutorials) for m
 
 ## Other related SportTracks plugins ##
   * [Unique Routes](http://www.zonefivesoftware.com/sporttracks/plugins/?p=unique-routes) View similar routes. Much of the functionality is integrated in Overlay plugin.
-  * [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) see [Trails Plugin](Overlay#Trails_Plugin.md).
+  * [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) see [Trails Plugin](Overlay#trails-plugin).
   * [Dot Racing](http://www.zonefivesoftware.com/sporttracks/plugins/?p=dot-racing) Non-free plugin with additional features, like integration with other old man biking plugins and as the name suggests, dot-racing.

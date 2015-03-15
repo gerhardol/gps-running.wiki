@@ -39,7 +39,7 @@ You don't need to specify each problem and then get the plugin to calculate it f
 ![images/plugins/highscore/highscore.png](images/plugins/highscore/highscore.png)
 
 ## Suggested Use ##
-The suggested usage is from [HighScore Trail](http://github.com/gerhardol/trails/wiki/Features#HighScore_Trail). The quick guide:
+The suggested usage is from [HighScore Trail](http://github.com/gerhardol/trails/wiki/Features#highscore-trail). The quick guide:
   * Select the activities you are interested in (Daily Activity or Reports).
   * Select Trails activity page
   * Select the HighScore Trail in the dropdown list.

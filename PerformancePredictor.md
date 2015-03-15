@@ -31,7 +31,7 @@ World Master Athletics ([WMA](http://www.world-masters-athletics.org/)), formerl
 
 The values can also be used to predict performances. If you perform at 60% of the world record at a certain age and distance, (with the usual reservations) many perform at 60% at other distances. The benefit of this model is that it takes into account that most runners loose speed before endurance. So for an older runner this model is often predicting better than the theoretical formulas. However all athletes are not aging the same way. See for instance [WikiPedia](http://en.wikipedia.org/wiki/Masters_athletics#Age-graded_tables) for a discussion about limits.
 
-The WAVA algorithm works quite well for activities shorter than 2h, see [PerformancePredictor#Elinder](PerformancePredictor#Elinder.md) for a discussion of longer estimations.
+The WAVA algorithm works quite well for activities shorter than 2h, see [Elinder](PerformancePredictor#elinder) for a discussion of longer estimations.
 
 ## Elinder ##
 Most athletes get a quite distinct performance drop for activities longer than 2 hours. The world records have a distinguished "knee" around 2h. The Elinder model has separate algorithms for activities shorter than the "knee" (infra distances) and longer (ultra distances), the knee is at the break even point.
@@ -75,7 +75,7 @@ Note: It is possible to change both the actual ("activity") and ideal ("optimize
 # How do I use it? #
 The plugin uses the "best" prediction for all selected activities. The complete time and distance for the activities is used. If HighScore plugin is used, the fastest time for some distances is used in addition to the complete distances. The distances that HS searches for is 40% (by default) of the distances to predict for. This will give faster predictions if the activity has warmup/cooldowns.
 
-The plugin can be used in both in the [Activity Page](PerformancePredictor#Activity_Page.md) and from [Edit](PerformancePredictor#Edit_menu.md). The result is the same. (The Edit menu remains from ST2 where an Activity page only could select one activity at a time.)
+The plugin can be used in both in the [Activity Page](#activity-page) and from [Edit](#edit-menu). The result is the same. (The Edit menu remains from ST2 where an Activity page only could select one activity at a time.)
 
 It is possible to manually override the source for the prediction. The time/distance can be manually changed in the activity page. The plugin displays one source for calculation, when manually overridden the font for the time/distance values changes from italics to regular.
 
