@@ -14,10 +14,10 @@ The spreadsheets are stored with the code, so if the the weblink does not work, 
 See the Developers wiki for pulling the text from the web spreadsheet to the code.
 
 Links to resources for this and other plugins:
-  * http://code.google.com/p/gps-running/source/browse/trunk/Resources.xls
-  * http://code.google.com/p/sporttracks-miscplugin/source/browse/trunk/Resources.xls
-  * http://code.google.com/p/trails/source/browse/trunk/Resources.xlsx
-  * http://code.google.com/p/sporttracks-activitypicture/source/browse/trunk/Resources.xls
+  * https://github.com/gerhardol/gps-running/raw/master/Resources.xlsx
+  * https://github.com/gerhardol/sporttracks-miscplugin/raw/master/Resources.xlsx
+  * https://github.com/gerhardol/trails/raw/master/Resources.xlsx
+  * https://github.com/gerhardol/sporttracks-activitypicture/raw/master/Resources.xlsx
   * http://matrix.codeplex.com/SourceControl/list/changesets (It seems like the complete blob has to be downloaded for Matrix)
 
 General question, create issues. PM/email at other questions.
@@ -27,8 +27,4 @@ Note: ApplyRoutes, Garmin Fitness and other plugins have a similar setup.
 # Hints #
 
 Some fitness related items have no generally accepted translation. There may not be a "perfect" translation. To get hints, you can peek at other plugins translations.
-
-
-
-
 

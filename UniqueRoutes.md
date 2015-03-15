@@ -2,7 +2,7 @@
 
 Note: This wiki is only partly updated to the features in this plugin.
 
-![images/uniqueroutes.png](images/uniqueroutes.png)
+![](images/plugins/uniqueroutes/uniqueroutes.png)
 
 # What does it do? #
 When you run outside it really matters what route you take if want to make a personal record. This is why it does not always make sense to compare, e.g., two 5k run on two different routes if one route is very hilly and the other is not. And worse, it may not make sense to compare two activities that cover the same route but are in the opposite direction. For example a route such as A -> B -> C (the route from A to C via B) may be more difficult than a route that cover the same points but are in the opposite direction; C -> B -> A. For example, running a route with a long slow ascend that ends with a sharp descent are often (that is what I experience) different in difficulty than the route that start with a sharp ascend and ends with a long slow descend. Therefore, manually trying weeding out all the routes that are similar to some activity that you are considering in SportTracks is - and I think you agree - very tedious.
@@ -14,7 +14,7 @@ The way it goes about evaluating if two activities are similar it tests if the t
 # Search for Similar Routes #
 The plugin can be used in several ways, also from other plugins.
 
-The suggested usage is from [UniqueRoutes Trail](http://code.google.com/p/trails/wiki/Features#UniqueRoutes_Trail). The quick guide:
+The suggested usage is from [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#UniqueRoutes_Trail). The quick guide:
   * Select the activity.
   * Select Trails activity page
   * Select the UniqueRoutes Trail in the dropdown list.
@@ -43,7 +43,7 @@ In this case, the complete route snippet (with a percent outside) must be includ
 Several other plugins has implemented support for directly using the Unique Routes plugin. Other plugins use the same settings as in Unique Routes (Radius, Category filter etc).
 
   * Search for similar activities:  [Overlay](http://www.zonefivesoftware.com/sporttracks/plugins/?p=overlay), [Matrix](http://www.zonefivesoftware.com/sporttracks/plugins/?p=matrix), [Dot Racing](http://www.zonefivesoftware.com/sporttracks/plugins/?p=dot-racing)
-  * Search for similar trails (route snippets/parts of activities): [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) - allows viewing the results in Graphs too. See [UniqueRoutes Trail](http://code.google.com/p/trails/wiki/Features#UniqueRoutes_Trail) and [Add similar with UniqueRoutes](http://code.google.com/p/trails/wiki/Features#Add_similar_with_UniqueRoutes) for more features.
+  * Search for similar trails (route snippets/parts of activities): [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails) - allows viewing the results in Graphs too. See [UniqueRoutes Trail](http://github.com/gerhardol/trails/wiki/Features#UniqueRoutes_Trail) and [Add similar with UniqueRoutes](http://code.google.com/p/trails/wiki/Features#Add_similar_with_UniqueRoutes) for more features.
   * Mark [Common Stretches](UniqueRoutes#Common_Stretches.md) to mark the parts matching the reference result. [Trails](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails)
   * Use [Common Stretches](UniqueRoutes#Common_Stretches.md) to set offset. [Overlay](http://www.zonefivesoftware.com/sporttracks/plugins/?p=overlay)
 

@@ -39,7 +39,7 @@ You don't need to specify each problem and then get the plugin to calculate it f
 ![images/plugins/highscore/highscore.png](images/plugins/highscore/highscore.png)
 
 ## Suggested Use ##
-The suggested usage is from [HighScore Trail](http://code.google.com/p/trails/wiki/Features#HighScore_Trail). The quick guide:
+The suggested usage is from [HighScore Trail](http://github.com/gerhardol/trails/wiki/Features#HighScore_Trail). The quick guide:
   * Select the activities you are interested in (Daily Activity or Reports).
   * Select Trails activity page
   * Select the HighScore Trail in the dropdown list.
@@ -65,7 +65,7 @@ To use the High Score plugin on multiple activities go to the activity report vi
 The popup dialog looks similar to the activity page.
 
 # Trails Integration #
-If [Trails plugin](http://code.google.com/p/trails/wiki/Features) is installed, HighScores can be viewed with detailed information in charts too. In addition, Trails can show HighScore for up to 10 activities for each goal.
+If [Trails plugin](http://github.com/gerhardol/trails/wiki/Features) is installed, HighScores can be viewed with detailed information in charts too. In addition, Trails can show HighScore for up to 10 activities for each goal.
 
 # Caveats #
   * I have experienced that the GPS points measured by my Forerunner 305 may be off by a lot if on small distances. For example, I found that I once ran 200 meters in 9 seconds (which, if you are in doubt, did not happen). I expect other GPS devices have the same weakness on measuring short distances, so you may find that high scores for small distances, time periods as well, are not that reliable.

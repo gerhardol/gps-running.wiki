@@ -60,7 +60,7 @@ Other changes:
   * HighScore: Activities without elevation did not display any data.
 
 2.0.366 2013-01-01 (Plugin Catalog)
-PerformancePredictor updates - Google Code [issue 28](https://code.google.com/p/gps-running/issues/detail?id=28)
+PerformancePredictor updates - Google Code [issue 28](https://github.com/gerhardol/gps-running/issues/28)
   * Disable Analyze menu item for multiple activities if HS is not installed
   * Show HS label if multiple activities and HS is not installed
   * Training and Extrapolate views could only be seen after switching activities
@@ -111,7 +111,7 @@ PerformancePredictor updates - Google Code [issue 28](https://code.google.com/p/
   * Overlay, UniqueRoutes, PerformancePredictor: Updated French translation
 
 1.9.286 2011-03-19
-  * All: Release resources when popup is closed. This could give a crash when editing an activity after or slower performance. See [issue 24](https://code.google.com/p/gps-running/issues/detail?id=24).
+  * All: Release resources when popup is closed. This could give a crash when editing an activity after or slower performance. See [issue 24](https://github.com/gerhardol/gps-running/issues/24).
   * Overlay using Track start time when displaying charts, to handle misformatted activities.
 
 1.9.271 2011-02-19
@@ -130,7 +130,7 @@ PerformancePredictor updates - Google Code [issue 28](https://code.google.com/p/
   * Italian translation
 
 1.9.256 2011-01-22
-  * HighScore: [issue 20](https://code.google.com/p/gps-running/issues/detail?id=20) Default value for min grade
+  * HighScore: [issue 20](https://github.com/gerhardol/gps-running/issues/20) Default value for min grade
 
 1.9.252 2011-01-18
   * HighScore: GUID fix
