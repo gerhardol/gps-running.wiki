@@ -56,16 +56,21 @@ Instructions:
     1. Save the file in .csv format, Field separation ",", specify the character format to be in UTF-8 (important!). These settings are default in Google SpreadSheet, but may have to be adjusted in OpenOffice/Excel. For GPS-Running (gid param differs): https://docs.google.com/spreadsheets/export?id=1gy-zMCf1eyEjX49F5ZcV4eZTDDsGC7qKJIfOMy7082c&exportFormat=csv&gid=0
   1. The script that updates translations is written by ST user markw65 (post about this in the [invitational ST developers forum](http://www.zonefivesoftware.com/SportTracks/Forums/viewtopic.php?p=34501#34501) and used in the ApplyRoutes plugin, with additions. The script is written in perl. I use the script in Cygwin, but other perl versions should work too (strawberry Perl is known to be working). The script requires some perl modules like XML::Simple. You will get messages when running it...
   1. The script requires no parameters when pulling the spreadsheet from the net. If the copy is local, check the script util/i18n.pl, to see how to adapt inparameters as paths. Example how I run it from the trunk directory with a local file:
-> `$ util/i18n.pl . . .`
-> > or
+  
+  `$ util/i18n.pl . . .`
+  
+    or
 
-> `$ util/i18n.pl file:g:/Users/go/dev/gc/gps-running/Resources.csv .`
-    1. Some features of the script:
+  `$ util/i18n.pl file:g:/Users/go/dev/gc/gps-running/Resources.csv .`
+  
+    Some features of the script:
       * Pull the files from Google
       * Check that spreadsheet and resx matches. Warn if definitions are completely missing. If the definitions differ, use commandline diff or optionally KDiff3 to display differences.
       * Show where there are .resx files but no translation
       * List number of matching and missing strings when writing the .resx
-      * See the strings missing, tab separated so the output can be pasted to a spreadsheet. Run with verbose: `$ env VERBOSE=10 util/i18n.pl . . .`
+      * See the strings missing, tab separated so the output can be pasted to a spreadsheet. Run with verbose:
+
+  `$ env VERBOSE=10 util/i18n.pl . . .`
 
 ### Util ###
 Some code (and part of the translation) is shared between the plugins. The source files (no libraries)  is put under Common/.
