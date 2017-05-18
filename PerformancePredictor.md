@@ -50,7 +50,7 @@ Besides predicting times the plugin also give suggestions regards to training. T
 In addition to predicting other distances from a certain activity, the plugin can extrapolate data for the activity based on other types of data.
 
 ### Temperature ###
-Compensate for higher lower temperatures. Slightly described in [Burton and Edholm 1969](http://coachsci.sdsu.edu/csa/vol36/rushall1.htm).
+Compensate for higher lower temperatures. Based on Jack Daniels Running Formula, but minimum set to 16 instead of. See also [RunSmart](https://runsmartproject.com/calculator/). Slightly described in [Burton and Edholm 1969](http://coachsci.sdsu.edu/csa/vol36/rushall1.htm).
 
 ### Weight ###
 The Weight affects performance. Some discussions at  [Runners World](http://www.runnersworld.com/weight-loss/whats-your-ideal-weight). However a too low weight will not improve the performance. The plugin will not present results lower than BMI 18.5 (if you have set your height correctly).
@@ -68,7 +68,7 @@ If the ideal conditions had occurred in your prime age... Your true personal bes
 
 Something that is not included is Hills. This is included in Trails plugin, using Performance prediction integration.
 
-Another unknown factor is Wind. Some estimations can be done using Weather and Power plugins.
+Another unknown factor is Wind. Some estimations can be done using old_man_biking's Weather and Power plugins.
 
 Note: It is possible to change both the actual ("activity") and ideal ("optimized") values. These values are then used for prediction, training and extrapolation.
 
