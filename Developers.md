@@ -8,7 +8,7 @@ Some specific notes for gps-running plugins, as well as many other plugins gerha
 The ST plugin API is described on the SportTracks site. Please sign up to the Developer Network before working with ST plugins (legal requirement).
 http://www.zonefivesoftware.com/sporttracks/developers/
 
-MS Visual Studio Express 2013 is used, but at the time of conversion versions after 2008 should happily work with the projects. The solution file can be considered as a template only (use your own copy) and is in VSE 2012 format.
+MS Visual Studio 2017 (Community edition sufficient) is required for a few C#7 syntacxes in a few plugins. For most plugins any version after 2008 (including Express) should happily work with the projects. The solution file can be considered as a template only (use your own copy).
 
 This project is adapted to be used without user changes. To achieve this in a simple way, the common paths etc are separated to a common file:
   1. Program paths etc uses environment variables
